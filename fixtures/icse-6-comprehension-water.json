@@ -1,0 +1,147 @@
+{
+  "request": {
+    "board": "ICSE",
+    "grade": "6",
+    "skill": "reading_comprehension",
+    "topic": "Saving water",
+    "difficulty": "standard",
+    "question_count": 9,
+    "variant": "UK",
+    "source_text": null
+  },
+  "worksheet": {
+    "title": "The Village That Saved Its Rain",
+    "general_instructions": "Read the passage carefully, then answer the questions that follow. Answer in complete sentences unless told otherwise.",
+    "passage": {
+      "title": "The Village That Saved Its Rain",
+      "text": "Every summer, the wells of Kothapalli ran dry. By April the women of the village walked nearly three kilometres each morning to fetch water from a pond that was shrinking day by day. Children missed school to help carry heavy pots, and the fields around the village turned a dusty brown colour.\n\nLakshmi, a teacher at the village school, noticed something strange. Every monsoon, heavy rain fell on Kothapalli for weeks, yet within a few months there was no water left. \"Where does all our rain go?\" she asked her students one afternoon. Together they followed a stream of rainwater after a storm. It rushed down the bare slopes, through the village lanes and out into the river, carrying the precious water far away.\n\nLakshmi and her students made a plan. They asked every family to fix a simple pipe from their roof to a covered tank, so that rain falling on the house would be stored instead of wasted. The older students drew posters explaining the idea, and they visited each home to show how the pipes worked. At first, many villagers laughed. \"A few drops from the roof will not fill a well,\" said the headman.\n\nThe students did not give up. With help from their parents, they built a small stone wall, called a check dam, across the stream above the village. When the next monsoon arrived, the dam slowed the rushing water. Instead of racing away, the water soaked slowly into the ground and filled the wells from below.\n\nBy the following summer, the wells of Kothapalli still held water in May. The women no longer walked to the distant pond, and the children stayed in their classrooms. Even the headman fixed a pipe to his roof. \"We were not short of rain,\" he admitted at the village meeting. \"We were short of ideas.\"\n\nToday, visitors come from nearby villages to see the check dam and the rooftop tanks. Lakshmi's students, now proud guides, explain the plan with the same posters they once carried from door to door."
+    },
+    "sections": [
+      {
+        "heading": "Section A: Understanding the passage",
+        "instructions": "Tick the correct answer.",
+        "questions": [
+          {
+            "number": 1,
+            "type": "mcq",
+            "prompt": "Why did the children of Kothapalli miss school in summer?",
+            "options": [
+              "They were working in the fields.",
+              "They helped carry water from the pond.",
+              "The school was closed for repairs.",
+              "They were visiting other villages."
+            ],
+            "marks": 1,
+            "answer_lines": 0,
+            "answer": "They helped carry water from the pond.",
+            "explanation": "Paragraph 1: 'Children missed school to help carry heavy pots.'"
+          },
+          {
+            "number": 2,
+            "type": "mcq",
+            "prompt": "What did Lakshmi and her students discover by following the rainwater?",
+            "options": [
+              "It soaked into the village fields.",
+              "It was collected by the headman.",
+              "It flowed away into the river.",
+              "It filled the pond near the school."
+            ],
+            "marks": 1,
+            "answer_lines": 0,
+            "answer": "It flowed away into the river.",
+            "explanation": "Paragraph 2: the water rushed 'out into the river, carrying the precious water far away'."
+          },
+          {
+            "number": 3,
+            "type": "true_false",
+            "prompt": "At first, all the villagers agreed with Lakshmi's plan.",
+            "options": [],
+            "marks": 1,
+            "answer_lines": 0,
+            "answer": "False — many villagers laughed at the idea at first.",
+            "explanation": "Paragraph 3: 'At first, many villagers laughed.'"
+          },
+          {
+            "number": 4,
+            "type": "true_false",
+            "prompt": "The check dam was built across the stream above the village.",
+            "options": [],
+            "marks": 1,
+            "answer_lines": 0,
+            "answer": "True",
+            "explanation": "Paragraph 4 states this directly."
+          },
+          {
+            "number": 5,
+            "type": "fill_blank",
+            "prompt": "Each family fixed a pipe from their roof to a covered ______.",
+            "options": [],
+            "marks": 1,
+            "answer_lines": 0,
+            "answer": "tank",
+            "explanation": "Paragraph 3: 'a simple pipe from their roof to a covered tank'."
+          }
+        ]
+      },
+      {
+        "heading": "Section B: Answer in your own words",
+        "instructions": "Write two or three sentences for each answer.",
+        "questions": [
+          {
+            "number": 6,
+            "type": "short_answer",
+            "prompt": "How did the check dam help fill the wells of Kothapalli?",
+            "options": [],
+            "marks": 2,
+            "answer_lines": 3,
+            "answer": "The check dam slowed down the rushing rainwater. Instead of flowing away, the water soaked slowly into the ground and filled the wells from below.",
+            "explanation": "One mark for 'slowed the water', one for 'soaked into the ground / filled wells from below'."
+          },
+          {
+            "number": 7,
+            "type": "short_answer",
+            "prompt": "What did the headman mean when he said, \"We were not short of rain. We were short of ideas\"?",
+            "options": [],
+            "marks": 2,
+            "answer_lines": 3,
+            "answer": "He meant that the village always received enough rain, but nobody had thought of a way to save it. The problem was a lack of planning, not a lack of water.",
+            "explanation": "Award full marks for recognising that rain was plentiful but was being wasted."
+          },
+          {
+            "number": 8,
+            "type": "long_answer",
+            "prompt": "Lakshmi's students did not give up when the villagers laughed at them. Describe two things they did to make their plan succeed, and say what this tells you about them.",
+            "options": [],
+            "marks": 4,
+            "answer_lines": 6,
+            "answer": "They drew posters and visited every home to explain how the roof pipes worked. They also built a check dam across the stream with help from their parents. This shows that they were determined, hard-working and willing to work together for their village.",
+            "explanation": "1 mark each for two actions (posters/home visits, check dam); 2 marks for a sensible quality with support."
+          }
+        ]
+      },
+      {
+        "heading": "Section C: Vocabulary",
+        "instructions": "Match each word from the passage with its meaning. Write the letter next to the number.",
+        "questions": [
+          {
+            "number": 9,
+            "type": "match",
+            "prompt": "Match the words with their meanings.\n1. precious\n2. shrinking\n3. distant\n4. admitted",
+            "options": [
+              "far away",
+              "agreed that something was true",
+              "very valuable",
+              "becoming smaller"
+            ],
+            "marks": 2,
+            "answer_lines": 1,
+            "answer": "1 – C, 2 – D, 3 – A, 4 – B",
+            "explanation": "Half a mark for each correct pair."
+          }
+        ]
+      }
+    ],
+    "rubric": [],
+    "total_marks": 15
+  }
+}

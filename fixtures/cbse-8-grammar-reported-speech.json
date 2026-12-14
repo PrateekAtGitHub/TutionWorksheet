@@ -1,0 +1,159 @@
+{
+  "request": {
+    "board": "CBSE",
+    "grade": "8",
+    "skill": "grammar",
+    "topic": "Reported speech and editing",
+    "difficulty": "standard",
+    "question_count": 10,
+    "variant": "UK",
+    "source_text": null
+  },
+  "worksheet": {
+    "title": "Reported Speech and Editing Practice",
+    "general_instructions": "Answer all questions. Write neatly in the space given. Marks for each question are shown in brackets.",
+    "passage": null,
+    "sections": [
+      {
+        "heading": "Section A: Choose the correct reported speech",
+        "instructions": "Tick the option that correctly changes the sentence into reported speech.",
+        "questions": [
+          {
+            "number": 1,
+            "type": "mcq",
+            "prompt": "Ravi said, \"I am tired.\"",
+            "options": [
+              "Ravi said that he was tired.",
+              "Ravi said that he is tired.",
+              "Ravi said that I was tired.",
+              "Ravi says that he was tired."
+            ],
+            "marks": 1,
+            "answer_lines": 0,
+            "answer": "Ravi said that he was tired.",
+            "explanation": "Reporting verb is in the past, so 'am' becomes 'was' and 'I' becomes 'he'."
+          },
+          {
+            "number": 2,
+            "type": "mcq",
+            "prompt": "The teacher said to us, \"Open your books.\"",
+            "options": [
+              "The teacher told us to open our books.",
+              "The teacher said us to open your books.",
+              "The teacher told us that open our books.",
+              "The teacher asked us that we open books."
+            ],
+            "marks": 1,
+            "answer_lines": 0,
+            "answer": "The teacher told us to open our books.",
+            "explanation": "Commands are reported with 'told + object + to-infinitive'; 'your' becomes 'our'."
+          },
+          {
+            "number": 3,
+            "type": "mcq",
+            "prompt": "Meena asked me, \"Where do you live?\"",
+            "options": [
+              "Meena asked me where did I live.",
+              "Meena asked me where I lived.",
+              "Meena asked me where do you live.",
+              "Meena told me where I lived."
+            ],
+            "marks": 1,
+            "answer_lines": 0,
+            "answer": "Meena asked me where I lived.",
+            "explanation": "Reported questions use statement word order (subject before verb) and backshift the tense."
+          },
+          {
+            "number": 4,
+            "type": "mcq",
+            "prompt": "He said, \"I will come tomorrow.\"",
+            "options": [
+              "He said that he would come the next day.",
+              "He said that he will come tomorrow.",
+              "He said that he would come tomorrow day.",
+              "He said he will came the next day."
+            ],
+            "marks": 1,
+            "answer_lines": 0,
+            "answer": "He said that he would come the next day.",
+            "explanation": "'will' becomes 'would' and 'tomorrow' becomes 'the next day'."
+          }
+        ]
+      },
+      {
+        "heading": "Section B: Editing",
+        "instructions": "Each sentence has one error. Write the incorrect word and its correction.",
+        "questions": [
+          {
+            "number": 5,
+            "type": "error_correction",
+            "prompt": "Yesterday my friends and I goes to the market.",
+            "options": [],
+            "marks": 1,
+            "answer_lines": 1,
+            "answer": "goes → went",
+            "explanation": "'Yesterday' needs the simple past."
+          },
+          {
+            "number": 6,
+            "type": "error_correction",
+            "prompt": "We buyed fresh vegetables for my mother.",
+            "options": [],
+            "marks": 1,
+            "answer_lines": 1,
+            "answer": "buyed → bought",
+            "explanation": "'Buy' is irregular; the past tense is 'bought'."
+          },
+          {
+            "number": 7,
+            "type": "error_correction",
+            "prompt": "The shopkeeper were very polite to us.",
+            "options": [],
+            "marks": 1,
+            "answer_lines": 1,
+            "answer": "were → was",
+            "explanation": "Singular subject 'the shopkeeper' takes 'was'."
+          },
+          {
+            "number": 8,
+            "type": "error_correction",
+            "prompt": "On the way home, we saw a accident.",
+            "options": [],
+            "marks": 1,
+            "answer_lines": 1,
+            "answer": "a → an",
+            "explanation": "'Accident' begins with a vowel sound, so it takes 'an'."
+          }
+        ]
+      },
+      {
+        "heading": "Section C: Change into reported speech",
+        "instructions": "Rewrite each sentence in reported speech.",
+        "questions": [
+          {
+            "number": 9,
+            "type": "rewrite",
+            "prompt": "Asha said to her brother, \"Please help me with my homework.\"",
+            "options": [],
+            "marks": 2,
+            "answer_lines": 2,
+            "answer": "Asha requested her brother to help her with her homework.",
+            "explanation": "A polite request is reported with 'requested + object + to-infinitive'; 'please' is dropped."
+          },
+          {
+            "number": 10,
+            "type": "rewrite",
+            "prompt": "The old man said, \"Honesty is the best policy.\"",
+            "options": [],
+            "marks": 2,
+            "answer_lines": 2,
+            "answer": "The old man said that honesty is the best policy.",
+            "explanation": "Universal truths keep the present tense in reported speech."
+          }
+        ]
+      }
+    ],
+    "rubric": [],
+    "total_marks": 12
+  }
+}
